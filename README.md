@@ -79,7 +79,7 @@ Mining        Blueprints   Routing         Robots       Security · FinOps
 
 | Credential | Focus |
 |---|---|
-| 🏅 **Principal Architect** | Enterprise automation architecture & governance |
+| 🏅 **Enterprise Architect** | Enterprise automation architecture & governance |
 | 🏅 **UiPath Advanced RPA Developer** | Advanced development, REFramework, best practices |
 | 🏅 **Agentic AI** | AI agent design, orchestration & deployment |
 | 🏅 **Business Analyst** | Process analysis & automation pipeline discovery |
