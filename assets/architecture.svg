@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Conceptual enterprise AI reference architecture"><rect width="1200" height="620" rx="16" fill="#0b1e2d"/><g font-family="Arial,sans-serif"><text x="40" y="42" fill="#fff" font-size="27" font-weight="700">Enterprise AI reference architecture</text><text x="40" y="69" fill="#a9c7d7" font-size="17">Conceptual pattern | Governed reasoning and reliable execution</text><rect x="40" y="94" width="820" height="72" rx="9" fill="#15374b" stroke="#397287"/><text x="60" y="124" fill="#72deea" font-size="19">01</text><text x="105" y="123" fill="#fff" font-size="22" font-weight="700">Business & experience</text><text x="105" y="148" fill="#c4dce6" font-size="17">Users | Events | Documents | Business objectives</text><path d="M450 166v19m-6 -7l6 7 6 -7" fill="none" stroke="#72deea" stroke-width="2"/><rect x="40" y="185" width="820" height="72" rx="9" fill="#15374b" stroke="#397287"/><text x="60" y="215" fill="#72deea" font-size="19">02</text><text x="105" y="214" fill="#fff" font-size="22" font-weight="700">Orchestration & policy</text><text x="105" y="239" fill="#c4dce6" font-size="17">Workflow routing | Agent coordination | Approval gates</text><path d="M450 257v19m-6 -7l6 7 6 -7" fill="none" stroke="#72deea" stroke-width="2"/><rect x="40" y="276" width="820" height="72" rx="9" fill="#15374b" stroke="#397287"/><text x="60" y="306" fill="#72deea" font-size="19">03</text><text x="105" y="305" fill="#fff" font-size="22" font-weight="700">Intelligence services</text><text x="105" y="330" fill="#c4dce6" font-size="17">LLMs | Grounded retrieval | Tools | Evaluation</text><path d="M450 348v19m-6 -7l6 7 6 -7" fill="none" stroke="#72deea" stroke-width="2"/><rect x="40" y="367" width="820" height="72" rx="9" fill="#15374b" stroke="#397287"/><text x="60" y="397" fill="#72deea" font-size="19">04</text><text x="105" y="396" fill="#fff" font-size="22" font-weight="700">Controlled execution</text><text x="105" y="421" fill="#c4dce6" font-size="17">APIs | RPA | Business rules | Exception handling</text><path d="M450 439v19m-6 -7l6 7 6 -7" fill="none" stroke="#72deea" stroke-width="2"/><rect x="40" y="458" width="820" height="72" rx="9" fill="#15374b" stroke="#397287"/><text x="60" y="488" fill="#72deea" font-size="19">05</text><text x="105" y="487" fill="#fff" font-size="22" font-weight="700">Enterprise systems</text><text x="105" y="512" fill="#c4dce6" font-size="17">ERP | CRM | DAM | Systems of record</text><rect x="880" y="94" width="280" height="436" rx="9" fill="#123e4e" stroke="#55cddc"/><text x="900" y="130" fill="#fff" font-size="24" font-weight="700">Governance</text><circle cx="906" cy="165" r="3" fill="#72deea"/><text x="920" y="171" font-size="18" fill="#e2f2f7">Identity &amp; access</text><circle cx="906" cy="208" r="3" fill="#72deea"/><text x="920" y="214" font-size="18" fill="#e2f2f7">Data protection</text><circle cx="906" cy="251" r="3" fill="#72deea"/><text x="920" y="257" font-size="18" fill="#e2f2f7">Human oversight</text><circle cx="906" cy="294" r="3" fill="#72deea"/><text x="920" y="300" font-size="18" fill="#e2f2f7">Audit &amp; traceability</text><circle cx="906" cy="337" r="3" fill="#72deea"/><text x="920" y="343" font-size="18" fill="#e2f2f7">Evaluation</text><circle cx="906" cy="380" r="3" fill="#72deea"/><text x="920" y="386" font-size="18" fill="#e2f2f7">Observability</text><circle cx="906" cy="423" r="3" fill="#72deea"/><text x="920" y="429" font-size="18" fill="#e2f2f7">Resilience</text><circle cx="906" cy="466" r="3" fill="#72deea"/><text x="920" y="472" font-size="18" fill="#e2f2f7">Cost control</text><rect x="40" y="550" width="1120" height="45" rx="8" fill="#214557"/><text x="600" y="579" text-anchor="middle" fill="#e6f7fb" font-size="19">Feedback loop: business outcomes | operational telemetry | continuous improvement</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Conceptual enterprise AI reference architecture">
+<rect width="1200" height="620" rx="16" fill="#151416"/>
+<g font-family="Arial,sans-serif">
+<text x="40" y="42" fill="#FBF2E4" font-size="27" font-weight="700">Enterprise AI reference architecture</text>
+<text x="40" y="69" fill="#D6C4AE" font-size="17">Conceptual pattern | Governed reasoning and reliable execution</text>
+<rect x="40" y="94" width="820" height="72" rx="9" fill="#242023" stroke="#685541"/>
+<text x="60" y="124" fill="#E0BF88" font-size="19">01</text>
+<text x="105" y="123" fill="#FBF2E4" font-size="22" font-weight="700">Business &amp;experience</text>
+<text x="105" y="148" fill="#E5D8C8" font-size="17">Users | Events | Documents | Business objectives</text>
+<path d="M450 166v19m-6 -7l6 7 6 -7" fill="none" stroke="#E0BF88" stroke-width="2"/>
+<rect x="40" y="185" width="820" height="72" rx="9" fill="#242023" stroke="#685541"/>
+<text x="60" y="215" fill="#E0BF88" font-size="19">02</text>
+<text x="105" y="214" fill="#FBF2E4" font-size="22" font-weight="700">Orchestration &amp;policy</text>
+<text x="105" y="239" fill="#E5D8C8" font-size="17">Workflow routing | Agent coordination | Approval gates</text>
+<path d="M450 257v19m-6 -7l6 7 6 -7" fill="none" stroke="#E0BF88" stroke-width="2"/>
+<rect x="40" y="276" width="820" height="72" rx="9" fill="#242023" stroke="#685541"/>
+<text x="60" y="306" fill="#E0BF88" font-size="19">03</text>
+<text x="105" y="305" fill="#FBF2E4" font-size="22" font-weight="700">Intelligence services</text>
+<text x="105" y="330" fill="#E5D8C8" font-size="17">LLMs | Grounded retrieval | Tools | Evaluation</text>
+<path d="M450 348v19m-6 -7l6 7 6 -7" fill="none" stroke="#E0BF88" stroke-width="2"/>
+<rect x="40" y="367" width="820" height="72" rx="9" fill="#242023" stroke="#685541"/>
+<text x="60" y="397" fill="#E0BF88" font-size="19">04</text>
+<text x="105" y="396" fill="#FBF2E4" font-size="22" font-weight="700">Controlled execution</text>
+<text x="105" y="421" fill="#E5D8C8" font-size="17">APIs | RPA | Business rules | Exception handling</text>
+<path d="M450 439v19m-6 -7l6 7 6 -7" fill="none" stroke="#E0BF88" stroke-width="2"/>
+<rect x="40" y="458" width="820" height="72" rx="9" fill="#242023" stroke="#685541"/>
+<text x="60" y="488" fill="#E0BF88" font-size="19">05</text>
+<text x="105" y="487" fill="#FBF2E4" font-size="22" font-weight="700">Enterprise systems</text>
+<text x="105" y="512" fill="#E5D8C8" font-size="17">ERP | CRM | DAM | Systems of record</text>
+<rect x="880" y="94" width="280" height="436" rx="9" fill="#2A2420" stroke="#AF8C5A"/>
+<text x="900" y="130" fill="#FBF2E4" font-size="24" font-weight="700">Governance</text>
+<circle cx="906" cy="165" r="3" fill="#E0BF88"/>
+<text x="920" y="171" font-size="18" fill="#F2E6D6">Identity &amp; access</text>
+<circle cx="906" cy="208" r="3" fill="#E0BF88"/>
+<text x="920" y="214" font-size="18" fill="#F2E6D6">Data protection</text>
+<circle cx="906" cy="251" r="3" fill="#E0BF88"/>
+<text x="920" y="257" font-size="18" fill="#F2E6D6">Human oversight</text>
+<circle cx="906" cy="294" r="3" fill="#E0BF88"/>
+<text x="920" y="300" font-size="18" fill="#F2E6D6">Audit &amp; traceability</text>
+<circle cx="906" cy="337" r="3" fill="#E0BF88"/>
+<text x="920" y="343" font-size="18" fill="#F2E6D6">Evaluation</text>
+<circle cx="906" cy="380" r="3" fill="#E0BF88"/>
+<text x="920" y="386" font-size="18" fill="#F2E6D6">Observability</text>
+<circle cx="906" cy="423" r="3" fill="#E0BF88"/>
+<text x="920" y="429" font-size="18" fill="#F2E6D6">Resilience</text>
+<circle cx="906" cy="466" r="3" fill="#E0BF88"/>
+<text x="920" y="472" font-size="18" fill="#F2E6D6">Cost control</text>
+<rect x="40" y="550" width="1120" height="45" rx="8" fill="#332A22"/>
+<text x="600" y="579" text-anchor="middle" fill="#F2E6D6" font-size="19">Feedback loop · business outcomes | operational telemetry | continuous improvement</text>
+</g>
+</svg>
