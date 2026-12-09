@@ -39,7 +39,7 @@ A single skill for the creator workflow across Claude Code, Codex, and OpenCode.
 
 A conceptual enterprise AI design that uses grounded retrieval to support agent reasoning, policy and approvals to route work, and APIs and automation to execute approved actions. Enterprise applications serve as the systems of record.
 
-<img src="https://raw.githubusercontent.com/MJ-Tech-Nexus/MJ-Tech-Nexus/main/assets/architecture.svg" width="100%" alt="Enterprise AI reference architecture showing business inputs, orchestration, intelligence services, controlled execution, and enterprise systems. Governance applies across all layers.">
+<img src="https://raw.githubusercontent.com/MJ-Tech-Nexus/MJ-Tech-Nexus/c36515e5d80ad6fd8dd64865cd81937a6f33b258/assets/architecture.svg" width="100%" alt="Enterprise AI reference architecture showing business inputs, orchestration, intelligence services, controlled execution, and enterprise systems. Governance applies across all layers.">
 
 ## Architecture practice
 
