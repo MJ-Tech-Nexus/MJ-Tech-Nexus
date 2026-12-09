@@ -25,9 +25,15 @@ Research content, develop scripts and copy, run local media workflows, and revie
 
 ### [MJ Scientific Intelligence AI](https://github.com/MJ-Tech-Nexus/mj-scientific-intelligence-ai)
 
-**Early-stage research**
+**Claude Code plugin for scientific instrumentation businesses**
 
-A repository for exploring scientific intelligence.
+Supports instrument service, sales, annual maintenance contracts, tenders, finance, and email workflows.
+
+### [MJ Creator Intelligence AI](https://github.com/MJ-Tech-Nexus/mj-creator-intelligence-ai)
+
+**Cross-platform creator skill**
+
+A single skill for the creator workflow across Claude Code, Codex, and OpenCode.
 
 ## Reference architecture
 
