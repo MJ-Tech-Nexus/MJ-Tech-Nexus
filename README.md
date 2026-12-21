@@ -1,6 +1,6 @@
 <img src="assets/profile-header.svg" width="100%" alt="Manikandan J, Enterprise Architect specialising in agentic AI, generative AI and intelligent automation">
 
-<p align="center"><a href="#selected-projects">Projects</a> &nbsp; · &nbsp; <a href="#how-i-design-for-exceptions">Architecture</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/manikandan-j-15a331159">LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.youtube.com/@Powerofmj">Power of MJ on YouTube</a></p>
+<p align="center"><a href="#selected-projects">Projects</a> &nbsp; · &nbsp; <a href="#explore-my-enterprise-ai-reference-architecture">Architecture</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/manikandan-j-15a331159">LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.youtube.com/@Powerofmj">Power of MJ on YouTube</a></p>
 
 ## Hi, I’m Manikandan
 
@@ -26,14 +26,11 @@ We used UiPath Document Understanding to extract invoice data. Cases below our c
 
 I use the same principle when designing AI agents. For each action, I define what evidence the agent needs, who can approve an exception and what the system should record.
 
-<details>
-<summary><strong>Explore my enterprise AI reference architecture</strong></summary>
-
-The diagram shows how business requests move through retrieval, orchestration and approval before an API or automation acts on an enterprise system.
+## Explore my enterprise AI reference architecture
 
 <img src="assets/architecture.svg" width="100%" alt="Business inputs flow through orchestration, intelligence services and controlled execution into enterprise systems, with governance across all layers.">
 
-</details>
+The diagram shows how business requests move through retrieval, orchestration and approval before an API or automation acts on an enterprise system.
 
 ## Community
 
