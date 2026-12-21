@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<title>Manikandan J | Enterprise Architect</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#09172b"/><stop offset="1" stop-color="#113555"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#588eff"/><stop offset="1" stop-color="#5df0d5"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#93d4fa" opacity=".23"/></pattern>
+<style>
+@keyframes flow{to{stroke-dashoffset:-480}}
+.signal{animation:flow 6s linear infinite}
+@media(prefers-reduced-motion:reduce){.signal{animation:none}}
+</style></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+<rect x="688" width="500" height="300" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="58" y="72" font-size="21" letter-spacing="4" font-weight="bold" fill="#66e4cf">ENTERPRISE ARCHITECT</text>
+<text x="54" y="165" font-size="80" font-weight="bold" letter-spacing="-3" fill="#f7fbff">Manikandan J</text>
+<text x="58" y="230" font-size="26" fill="#c5ddf4">Agentic AI · Generative AI · Intelligent Automation</text>
+</g>
+<g transform="translate(964 208)">
+<path d="M-154 0 0 -68 154 0 0 68Z" fill="#102c49" stroke="url(#line)" stroke-width="2"/>
+<path class="signal" d="M-154 0 0 68 154 0" stroke="#92ffed" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 136" stroke-dashoffset="80" fill="none"/>
+<circle cx="154" r="5" fill="#7bf2dc"/><circle cx="-154" r="5" fill="#80aeff"/></g><g transform="translate(964 150)">
+<path d="M-154 0 0 -68 154 0 0 68Z" fill="#102c49" stroke="url(#line)" stroke-width="2"/>
+<path class="signal" d="M-154 0 0 68 154 0" stroke="#92ffed" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 136" stroke-dashoffset="40" fill="none"/>
+<circle cx="154" r="5" fill="#7bf2dc"/><circle cx="-154" r="5" fill="#80aeff"/></g><g transform="translate(964 92)">
+<path d="M-154 0 0 -68 154 0 0 68Z" fill="#102c49" stroke="url(#line)" stroke-width="2"/>
+<path class="signal" d="M-154 0 0 68 154 0" stroke="#92ffed" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 136" stroke-dashoffset="0" fill="none"/>
+<circle cx="154" r="5" fill="#7bf2dc"/><circle cx="-154" r="5" fill="#80aeff"/></g>
+<path d="M904 92 964 65 1024 92 964 119Z" fill="url(#line)"/>
+</svg>
